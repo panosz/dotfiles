@@ -18,13 +18,13 @@ $php\
 $java\
 $kotlin\
 $haskell\
-$hostname\
 $python\
 [](fg:color_blue bg:color_bg3)\
 $docker_context\
 $conda\
 [](fg:color_bg3 bg:color_bg1)\
 $time\
+$hostname\
 [ ](fg:color_bg1)\
 $line_break$character"""
 
@@ -44,7 +44,8 @@ color_yellow = '#d79921'
 
 [hostname]
 ssh_only = true
-format = '[$ssh_symbol](bold blue) on [$hostname](bold red) '
+style = "fg:bold red bg:color_bg1"
+format = '[$ssh_symbol on $hostname]($style)'
 trim_at = '.companyname.com'
 disabled = false
 
